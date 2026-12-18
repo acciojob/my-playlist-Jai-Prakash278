@@ -1,1 +1,50 @@
 /*  your css code here. If applicable */
+*{
+	box-sizing : border-box;
+}
+
+body {
+	background-color : rgb(204, 204, 204);
+	font-family : sans-serif
+}
+
+h1, h2 {
+	text-align : center;
+}
+
+ul {
+	background-color : #fff;
+	padding : 20px;
+	border : 1px solid black;
+	border-radius : 10px;
+}
+
+ul li {
+    list-style-type: none;
+    padding: 5px;
+}
+
+ul a {
+	text-decoration-line : none;
+}
+
+.container {
+	background-color : rgb(255, 255, 255);
+	border : 1px solid black;
+	border-radius : 10px
+}
+
+.player_one,
+.player_two {
+    background-color: rgb(255, 255, 255);
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.player_two audio {
+    width: 100%;
+}
+
+.player_one video {
+    display: block;
+}
